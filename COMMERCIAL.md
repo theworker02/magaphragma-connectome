@@ -1,13 +1,13 @@
-# Commercial licensing Ã¢â‚¬â€ Vigilia Connectome
+# Commercial use and optional agreements
 
-**Vigilia Connectome** is proprietary software. Production use, redistribution, SaaS hosting, and OEM embedding require a written commercial license or completed acquisition.
+The [MIT License](./LICENSE) permits production use, redistribution, embedding and commercial hosting without a paid license. Include the copyright and permission notices in all copies or substantial portions of the software.
 
 ## Contact
 
 - GitHub: [@theworker02](https://github.com/theworker02)
 - Funding / support: [thanks.dev/u/gh/theworker02](https://thanks.dev/u/gh/theworker02)
 
-## Process
+## Process for optional agreements
 
 1. Describe intended use (seats, deployment, redistribution).
 2. Execute NDA if needed.
@@ -21,4 +21,4 @@ This file is not legal advice and does not create a binding offer.
 
 ## After sale
 
-A completed acquisition or commercial license does **not** automatically convert Vigilia Connectome to open source. Post-closing rights are only those granted in the definitive agreement; absent an express open-source relicense, the Product stays proprietary.
+For additional rights or services included in a sale, refer to the definitive agreement.

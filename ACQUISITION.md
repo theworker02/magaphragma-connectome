@@ -5,19 +5,19 @@
 **Default branch:** `main`  
 **Primary language:** Python  
 **Status:** Diligence briefing only. **No acquisition has occurred** by virtue of this file.  
-**License:** Proprietary â€” sale, written commercial license, or completed asset transfer required (see root `LICENSE`).  
+**License:** [MIT](./LICENSE).
 **Valuation:** Not stated.  
 **Contact:** GitHub [@theworker02](https://github.com/theworker02) Â· [thanks.dev/u/gh/theworker02](https://thanks.dev/u/gh/theworker02)
 
-> Cloning or forking this repository does **not** grant production, redistribution, SaaS, OEM, or commercial rights.
+> The MIT License permits production use, redistribution, SaaS, OEM and commercial use.
 
 ---
 
 ## 1. Executive thesis
 
-This project is **proprietary**. Production use, redistribution, and commercial deployment require a written commercial license or completed acquisition. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02). <img src="figures/organism/megaphragma-viggianii-head-eye-sem.jpg" alt="Scanning electron micrographs of a female Megaphragma viggianii head and compound eye" width="820" /> <p align="center"><em>Megaphragma viggianii</em> Ã¢â‚¬â€ female head and compound eye (SEM).<br />
+The MIT License permits production use, redistribution and commercial deployment. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02). <img src="figures/organism/megaphragma-viggianii-head-eye-sem.jpg" alt="Scanning electron micrographs of a female Megaphragma viggianii head and compound eye" width="820" /> <p align="center"><em>Megaphragma viggianii</em> Ã¢â‚¬â€ female head and compound eye (SEM).<br />
 
-**Why a buyer cares:** Vigilia Connectome packages transferable product IP â€” source, docs, in-repo brand assets, and a diligence room under `docs/acquisition/` â€” under a clear proprietary posture so diligence can proceed without mistaking the repo for open source.
+**Why a buyer cares:** The source, documentation, brand assets and diligence materials in `docs/acquisition/` are available for review. The software uses the MIT License.
 
 ---
 
@@ -28,7 +28,7 @@ This project is **proprietary**. Production use, redistribution, and commercial 
 | Product | Vigilia Connectome |
 | Repo | `theworker02/magaphragma-connectome` |
 | Language | Python |
-| Open source? | **No** â€” proprietary |
+| Open source? | Yes, MIT |
 | Rightsholder | theworker02 |
 | Diligence pack | `docs/acquisition/` |
 
@@ -51,7 +51,7 @@ This project is **proprietary**. Production use, redistribution, and commercial 
 
 ## 3. Problem / opportunity
 
-Teams evaluating Vigilia Connectome typically need either (a) a commercial right to run or embed it, or (b) outright ownership of the Product IP for strategic build-out. Public GitHub visibility without a proprietary license creates false assumptions about free production use. This brief and the linked data room make the commercial path explicit.
+Teams can run or embed the software under the MIT License. This brief and the linked data room cover the separate option of acquiring product assets.
 
 ---
 
@@ -124,7 +124,7 @@ Commercial terms (price, earnouts, escrow) are negotiated under NDA with counsel
 
 | Document | Purpose |
 |----------|---------|
-| `LICENSE` | Proprietary â€” no default grant |
+| `LICENSE` | MIT License |
 | `docs/acquisition/README.md` | Data-room index |
 | `docs/acquisition/EXECUTIVE_SUMMARY.md` | One-page thesis |
 | `README.md` | Product overview |
